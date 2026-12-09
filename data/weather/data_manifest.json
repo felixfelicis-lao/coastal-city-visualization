@@ -1,0 +1,67 @@
+{
+  "模型": "ERA5",
+  "时区": "Asia/Shanghai",
+  "起止日期": [
+    "2025-01-01",
+    "2025-12-31"
+  ],
+  "逐日行数": 2190,
+  "月度行数": 72,
+  "缺失处理": "不插值、不填零；缺失即拒绝发布",
+  "来源": [
+    {
+      "城市": "湛江",
+      "请求链接": "https://archive-api.open-meteo.com/v1/archive?latitude=21.27&longitude=110.36&start_date=2025-01-01&end_date=2025-12-31&models=era5&timezone=Asia%2FShanghai&temperature_unit=celsius&precipitation_unit=mm&daily=temperature_2m_mean%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Csunshine_duration&hourly=relative_humidity_2m",
+      "获取时间_UTC": "2026-12-08T09:10:12.200091+00:00",
+      "有效日数": 365,
+      "有效小时数": 8760,
+      "原始文件": "daily_raw/湛江.json",
+      "SHA256": "1d0f19946fa8c926669757715a1e97099e68b9531e34eab9dfc019680cc00a00"
+    },
+    {
+      "城市": "北海",
+      "请求链接": "https://archive-api.open-meteo.com/v1/archive?latitude=21.48&longitude=109.12&start_date=2025-01-01&end_date=2025-12-31&models=era5&timezone=Asia%2FShanghai&temperature_unit=celsius&precipitation_unit=mm&daily=temperature_2m_mean%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Csunshine_duration&hourly=relative_humidity_2m",
+      "获取时间_UTC": "2026-12-08T09:13:03.255272+00:00",
+      "有效日数": 365,
+      "有效小时数": 8760,
+      "原始文件": "daily_raw/北海.json",
+      "SHA256": "b158b393d6f2bfc25266779a8da5f899821744bb4c3179a4fcf6b239eb6369c8"
+    },
+    {
+      "城市": "三亚",
+      "请求链接": "https://archive-api.open-meteo.com/v1/archive?latitude=18.25&longitude=109.51&start_date=2025-01-01&end_date=2025-12-31&models=era5&timezone=Asia%2FShanghai&temperature_unit=celsius&precipitation_unit=mm&daily=temperature_2m_mean%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Csunshine_duration&hourly=relative_humidity_2m",
+      "获取时间_UTC": "2026-12-08T09:13:35.705960+00:00",
+      "有效日数": 365,
+      "有效小时数": 8760,
+      "原始文件": "daily_raw/三亚.json",
+      "SHA256": "4d843ea31973169631a1b0454201e604e587ad5305136f5d872c34d606272e3c"
+    },
+    {
+      "城市": "青岛",
+      "请求链接": "https://archive-api.open-meteo.com/v1/archive?latitude=36.07&longitude=120.38&start_date=2025-01-01&end_date=2025-12-31&models=era5&timezone=Asia%2FShanghai&temperature_unit=celsius&precipitation_unit=mm&daily=temperature_2m_mean%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Csunshine_duration&hourly=relative_humidity_2m",
+      "获取时间_UTC": "2026-12-08T09:13:57.148464+00:00",
+      "有效日数": 365,
+      "有效小时数": 8760,
+      "原始文件": "daily_raw/青岛.json",
+      "SHA256": "39f4444ce6684be4d0e568d28a5468b7d4986108c3f07178ace53ddd5942b049"
+    },
+    {
+      "城市": "舟山",
+      "请求链接": "https://archive-api.open-meteo.com/v1/archive?latitude=29.99&longitude=122.21&start_date=2025-01-01&end_date=2025-12-31&models=era5&timezone=Asia%2FShanghai&temperature_unit=celsius&precipitation_unit=mm&daily=temperature_2m_mean%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Csunshine_duration&hourly=relative_humidity_2m",
+      "获取时间_UTC": "2026-12-08T09:14:15.307783+00:00",
+      "有效日数": 365,
+      "有效小时数": 8760,
+      "原始文件": "daily_raw/舟山.json",
+      "SHA256": "086888c0a7537769ecb746d9e989012aa507bdfa82ed94370fdf2374cd915cce"
+    },
+    {
+      "城市": "大连",
+      "请求链接": "https://archive-api.open-meteo.com/v1/archive?latitude=38.91&longitude=121.61&start_date=2025-01-01&end_date=2025-12-31&models=era5&timezone=Asia%2FShanghai&temperature_unit=celsius&precipitation_unit=mm&daily=temperature_2m_mean%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Csunshine_duration&hourly=relative_humidity_2m",
+      "获取时间_UTC": "2026-12-08T09:14:25.213393+00:00",
+      "有效日数": 365,
+      "有效小时数": 8760,
+      "原始文件": "daily_raw/大连.json",
+      "SHA256": "a87bd982f509521a1af6f781ebbd9c689243d947b52f43de8dd15f4814899453"
+    }
+  ]
+}

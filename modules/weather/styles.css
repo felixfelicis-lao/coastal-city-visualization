@@ -1,0 +1,12 @@
+/* 仅压缩天气模块的留白，保留控件、文字与图表交互。 */
+.st-key-weather_compact [data-testid="stVerticalBlock"] {gap:0.65rem;}
+.st-key-weather_compact .hero-title {font-size:34px;margin-bottom:5px;}
+.st-key-weather_compact .hero-sub {margin-bottom:12px;font-size:15px;}
+.st-key-weather_compact .eyebrow {margin-bottom:5px;}
+.st-key-weather_compact [data-testid="stMetric"] {padding:10px 14px;}
+.st-key-weather_compact h2 {padding-top:0.35rem;padding-bottom:0.35rem;font-size:1.45rem;}
+.st-key-weather_compact h3 {padding-top:0.3rem;padding-bottom:0.3rem;font-size:1.2rem;}
+.st-key-weather_compact hr {margin:0.55rem 0;}
+@media(max-width:700px) {
+ .st-key-weather_compact .hero-title {font-size:28px;}
+}

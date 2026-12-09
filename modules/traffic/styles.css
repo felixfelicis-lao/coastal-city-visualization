@@ -1,0 +1,24 @@
+/* 交通页面独立样式：地图外侧留白可用于正常页面滚动。 */
+.block-container:has(.st-key-traffic_compact){max-width:none;padding-left:clamp(24px,4vw,64px);padding-right:clamp(24px,4vw,64px)}
+.st-key-traffic_map_card{border:1px solid #40546e!important;border-radius:20px!important;background:#111c2c!important;padding:24px!important;box-shadow:0 14px 40px #0003;overflow:hidden}
+.map-card-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;color:#edf3ff;font-size:20px;font-weight:650;letter-spacing:.5px}
+.map-card-badge{font-size:12px;font-weight:500;letter-spacing:0;color:#75dfd0;background:#19352f;border:1px solid #2b554c;border-radius:20px;padding:5px 12px;white-space:nowrap}
+.map-card-help{color:#9eafc6;font-size:13px;line-height:1.7;padding-bottom:12px;border-bottom:1px solid #2b3a50}
+.st-key-traffic_map_card [data-testid="stPlotlyChart"]{border:1px solid #293d55;border-radius:12px;overflow:hidden}
+.map-card-footer{color:#8da1ba;font-size:12px;padding-top:12px;border-top:1px solid #2b3a50;line-height:1.7}
+@media(max-width:700px){.st-key-traffic_map_card{padding:14px!important}.map-card-heading{font-size:17px}}
+
+/* 地图边界保持清晰，减少厚重外框与无效留白。 */
+.st-key-traffic_map_card{padding:18px!important;border-radius:16px!important;border-color:#354b65!important;box-shadow:0 8px 28px #0002}
+.st-key-traffic_map_card [data-testid="stPlotlyChart"]{border-color:#30445d;border-radius:10px}
+
+/* 交通页面紧凑排版，保留地图边界和原比例约束。 */
+.st-key-traffic_compact [data-testid="stVerticalBlock"]{gap:.65rem}
+.st-key-traffic_compact .hero-title{font-size:34px;margin-bottom:5px}
+.st-key-traffic_compact .eyebrow{margin-bottom:5px}
+.st-key-traffic_compact [data-testid="stMetric"]{padding:10px 14px}
+.st-key-traffic_compact h2{font-size:1.45rem;padding-top:.35rem;padding-bottom:.35rem}
+.st-key-traffic_compact h3{font-size:1.2rem;padding-top:.3rem;padding-bottom:.3rem}
+.st-key-traffic_compact .st-key-traffic_map_card{padding:12px!important}
+.st-key-traffic_compact hr{margin:.55rem 0}
+@media(max-width:700px){.st-key-traffic_compact .hero-title{font-size:28px}}
